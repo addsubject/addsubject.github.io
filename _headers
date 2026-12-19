@@ -1,0 +1,20 @@
+# Cloudflare Pages (V6): Sicherheits-Kopfzeilen und Zwischenspeicher. Greift nur dort, nicht in Vite/GitHub Pages.
+# Die Content-Security-Policy steckt schon als Meta-Tag im Bau (vite.config.ts); hier nur die Kopfzeilen, die ein Meta-Tag nicht kann.
+# frame-ancestors geht nur als Kopfzeile: X-Frame-Options DENY deckt das ab.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: microphone=(self), camera=(), geolocation=(), payment=()
+
+# Dienstprogramme und Einstieg immer frisch (Updates sofort), gebaute Dateien mit Hash dauerhaft
+/index.html
+  Cache-Control: no-cache
+/push-sw.js
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Cache-Control: no-cache
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
