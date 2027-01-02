@@ -1,0 +1,1 @@
+self.APP_AUSGABE = {"name":"AddSubject","tag":"addsubject-chat","openType":"addsubject-open","badge":"https://kywnqsfhbtewyyetqwui.supabase.co/storage/v1/object/public/presse/5f5c881a-d1ae-48de-b773-99094786897d/app-symbol-badge.png","datenbank":"https://kywnqsfhbtewyyetqwui.supabase.co"};
